@@ -184,10 +184,11 @@ notebooks/
   Proyecto-aplicado-Desa.ipynb      cuaderno de trabajo (versión 2)
   Proyecto-aplicado-v1-1-Prod.ipynb versión 1 congelada; no se edita
 requirements.txt                    dependencias del entorno local
-src/                                vacío por ahora
 ```
 
-Las imágenes (`data/`) y el entorno virtual (`.venv/`) están excluidos en `.gitignore`.
+Las imágenes (`data/`), el entorno virtual (`.venv/`), los pesos de modelos (`*.pt`, `*.pth`, `*.ckpt`), los arreglos guardados (`*.npz`, `*.pkl`) y los archivos de llaves (`.env`) están excluidos en `.gitignore`.
+
+Las salidas de los cuadernos se conservan a propósito: cada cifra del texto sale de la salida de una celda (regla 5), y sin ellas nadie podría verificarlas sin volver a correr todo. Por eso no se usa `nbstripout`.
 
 El cuaderno sigue el ciclo de un proyecto de ciencia de datos:
 

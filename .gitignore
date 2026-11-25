@@ -3,3 +3,9 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+.env
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
