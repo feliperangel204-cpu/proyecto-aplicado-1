@@ -166,14 +166,6 @@ La versión 1, sin lectores de texto, cumplía la latencia en CPU y GPU de Colab
 4. Capturar al menos tres días separados por referencia, en turnos de mañana y de noche, con los dos miembros de cada par de volumen en la misma sesión y con registro de fecha, turno, lote de etiqueta y código SAP.
 5. Comparar el modelo con AI Classify, la herramienta instalada, sobre la misma partición de prueba.
 
-## Preguntas abiertas para MV Perception
-
-1. ¿Qué módulo Jetson Orin tendrá el equipo de producción? Define si el OCR corre en GPU y con qué tiempo.
-2. ¿El PLC puede enviar al sistema de visión el código de la referencia esperada? Si puede, el sistema opera como verificador (modo A).
-3. ¿Se pueden capturar más días de las referencias que hoy tienen uno solo?
-4. ¿El 95 % de precisión se mide como exactitud global, por clase o por decisión?
-5. ¿Se confirman las carpetas 2 y 10 (Colágeno Savital 510) como una sola referencia?
-
 ## Estructura del repositorio
 
 ```
