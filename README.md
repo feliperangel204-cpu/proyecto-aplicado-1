@@ -5,7 +5,7 @@ Empresa aliada: MV Perception (Cali)
 
 Equipo: Luis Felipe Rangel · Daniel Alarcón · Edward Atehortua · Angie Tamara · Frank Mendoza
 
-Estado al 20 de noviembre de 2026. La versión 2 se midió en la prueba (sección 3.24 del cuaderno). En un día nuevo, la cadena de red y lectores de texto acierta 93,3 % con MobileNetV3-Small y 87,0 % con ResNet18, frente a cerca de 63 % de la versión 1. No llega a la meta de 95 %, y la cadena completa tarda unos 320 ms en un Mac M4, por encima de los 240 ms de la meta. Con estas cifras el modelo no supera todavía la evaluación, y llevarlo a la planta queda como una decisión posterior. El informe final está en [`informe/`](informe/).
+Estado al 27 de noviembre de 2026 (entrega final). La versión 2 se midió en la prueba (sección 3.24 del cuaderno). En un día nuevo, la cadena de red y lectores de texto acierta 93,3 % con MobileNetV3-Small y 87,0 % con ResNet18, frente a cerca de 63 % de la versión 1. No llega a la meta de 95 %, y la cadena completa tarda unos 320 ms en un Mac M4, por encima de los 240 ms de la meta. Con estas cifras el modelo no supera todavía la evaluación, y llevarlo a la planta queda como una decisión posterior. El informe final está en [`informe/`](informe/).
 
 ---
 
@@ -178,7 +178,7 @@ La versión 1, sin lectores de texto, cumplía la latencia en CPU y GPU de Colab
 
 ```
 informe/
-  informe_proyecto_aplicado.pdf     informe final (versión 13 del 20 de noviembre)
+  informe_proyecto_aplicado.pdf     informe final entregado el 27 de noviembre de 2026
   informe_proyecto_aplicado.docx    el mismo informe, editable
 notebooks/
   Proyecto-aplicado-Desa.ipynb      cuaderno de trabajo (versión 2)
